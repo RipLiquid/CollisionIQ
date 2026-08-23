@@ -415,19 +415,4 @@ Additional limitations include:
 * Possible reporting differences across years
 * Limited environmental and roadway-condition features
 
-Future versions could incorporate weather, road geometry, speed limits, traffic volumes, intersection characteristics, and historical location-based risk.
-
-## Future Improvements
-
-Potential extensions include:
-
-* Interactive Streamlit dashboard
-* Historical collision-risk prediction by location
-* Weather integration
-* Road and intersection features
-* Traffic-volume normalization
-* More advanced geospatial clustering
-* Model probability calibration
-* Gradient boosting models
-* Deployment of the trained model through a web interface
 
