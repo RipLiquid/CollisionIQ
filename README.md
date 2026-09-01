@@ -1,5 +1,7 @@
 # CollisionIQ
 
+[![CollisionIQ CI](https://github.com/RipLiquid/CollisionIQ/actions/workflows/ci.yml/badge.svg)](https://github.com/RipLiquid/CollisionIQ/actions/workflows/ci.yml)
+
 CollisionIQ is a Python-based data science and machine learning project that analyzes more than 825,000 Toronto traffic collision records to identify temporal, geographic, and road-user patterns associated with injury collisions.
 
 The project combines data cleaning, exploratory data analysis, geospatial visualization, interactive mapping, feature engineering, and machine learning to classify whether a recorded collision involved an injury.
@@ -8,12 +10,12 @@ The project combines data cleaning, exploratory data analysis, geospatial visual
 
 CollisionIQ analyzes Toronto traffic collision data from 2014 through 2026 and explores questions such as:
 
-* When do the most traffic collisions occur?
-* At what times are collisions more likely to involve injuries?
-* Which road users are most strongly associated with injury collisions?
-* Which Toronto neighbourhoods record the highest collision counts?
-* Where are collision hotspots geographically concentrated?
-* Can machine learning classify injury collisions from recorded collision characteristics?
+- When do the most traffic collisions occur?
+- At what times are collisions more likely to involve injuries?
+- Which road users are most strongly associated with injury collisions?
+- Which Toronto neighbourhoods record the highest collision counts?
+- Where are collision hotspots geographically concentrated?
+- Can machine learning classify injury collisions from recorded collision characteristics?
 
 The final model is a class-balanced Logistic Regression pipeline trained on temporal, geographic, and road-user features.
 
@@ -21,21 +23,21 @@ The final model is a class-balanced Logistic Regression pipeline trained on temp
 
 The cleaned dataset contains:
 
-* **825,261 usable collision records**
-* **112,294 injury collisions**
-* **690,856 records with valid geographic coordinates**
-* Approximately **13.6%** of collisions classified as injury collisions
+- **825,261 usable collision records**
+- **112,294 injury collisions**
+- **690,856 records with valid geographic coordinates**
+- Approximately **13.6%** of collisions classified as injury collisions
 
 The final machine learning model achieved:
 
-| Metric            |     Score |
-| ----------------- | --------: |
-| Accuracy          |    ~88.1% |
-| Precision         |    ~56.3% |
-| Recall            |    ~56.4% |
-| F1 Score          | **0.564** |
-| ROC-AUC           | **0.787** |
-| Average Precision |     ~0.53 |
+| Metric | Score |
+|---|---:|
+| Accuracy | ~88.1% |
+| Precision | ~56.3% |
+| Recall | ~56.4% |
+| F1 Score | **0.564** |
+| ROC-AUC | **0.787** |
+| Average Precision | ~0.53 |
 
 ### Confusion Matrix
 
@@ -48,10 +50,10 @@ The final model produced:
 
 This corresponds to:
 
-* **131,558** correctly classified non-injury collisions
-* **12,623** correctly classified injury collisions
-* **9,778** false-positive injury classifications
-* **9,769** injury collisions missed by the model
+- **131,558** correctly classified non-injury collisions
+- **12,623** correctly classified injury collisions
+- **9,778** false-positive injury classifications
+- **9,769** injury collisions missed by the model
 
 ## Key Findings
 
@@ -61,10 +63,10 @@ Pedestrian and bicycle involvement showed the strongest association with injury 
 
 Exploratory analysis found approximately:
 
-* Pedestrian-involved collisions: **~80% injury rate**
-* Bicycle-involved collisions: **~74% injury rate**
-* Motorcycle-involved collisions: **~36% injury rate**
-* Automobile-involved collisions: **~13–14% injury rate**
+- Pedestrian-involved collisions: **~80% injury rate**
+- Bicycle-involved collisions: **~74% injury rate**
+- Motorcycle-involved collisions: **~36% injury rate**
+- Automobile-involved collisions: **~13–14% injury rate**
 
 The Logistic Regression model also identified pedestrian and bicycle involvement as its strongest positive features.
 
@@ -149,16 +151,16 @@ INJURY_COLLISIONS
 
 The final model uses:
 
-* Hour of day
-* Month
-* Day of week
-* Toronto Police division
-* Neighbourhood
-* Automobile involvement
-* Motorcycle involvement
-* Passenger involvement
-* Bicycle involvement
-* Pedestrian involvement
+- Hour of day
+- Month
+- Day of week
+- Toronto Police division
+- Neighbourhood
+- Automobile involvement
+- Motorcycle involvement
+- Passenger involvement
+- Bicycle involvement
+- Pedestrian involvement
 
 Road-user variables are converted to binary indicators, while categorical variables are processed using one-hot encoding.
 
@@ -166,12 +168,12 @@ Road-user variables are converted to binary indicators, while categorical variab
 
 Several modeling approaches were tested:
 
-| Model                                  |  F1 Score |   ROC-AUC |
-| -------------------------------------- | --------: | --------: |
-| Logistic Regression Baseline           |     0.560 |     0.780 |
-| Random Forest                          |     0.560 |     0.780 |
-| Feature-Engineered Logistic Regression |     0.559 |     0.785 |
-| **Final Cleaned Logistic Regression**  | **0.564** | **0.787** |
+| Model | F1 Score | ROC-AUC |
+|---|---:|---:|
+| Logistic Regression Baseline | 0.560 | 0.780 |
+| Random Forest | 0.560 | 0.780 |
+| Feature-Engineered Logistic Regression | 0.559 | 0.785 |
+| **Final Cleaned Logistic Regression** | **0.564** | **0.787** |
 
 Increasing model complexity did not substantially improve performance.
 
@@ -217,22 +219,26 @@ These coefficients represent associations within the model and should not be int
 
 The raw dataset required several preprocessing steps:
 
-* Parsed approximately 825,000 GeoJSON features
-* Converted collision dates from millisecond timestamps
-* Converted year and hour columns to numeric values
-* Replaced artificial `"None"` strings with missing values
-* Converted missing fatality values to zero
-* Identified invalid `(0, 0)` geographic coordinates
-* Preserved non-geographic records for statistical analysis
-* Removed four records with unusable injury target values
-* Identified 6,622 records where all road-user fields contained `N/R`
-* Excluded those `N/R` records from the final modeling dataset
-* Converted road-user features into binary indicators
+- Parsed approximately 825,000 GeoJSON features
+- Converted collision dates from millisecond timestamps
+- Converted year and hour columns to numeric values
+- Replaced artificial `"None"` strings with missing values
+- Converted missing fatality values to zero
+- Identified invalid `(0, 0)` geographic coordinates
+- Preserved non-geographic records for statistical analysis
+- Removed four records with unusable injury target values
+- Identified 6,622 records where all road-user fields contained `N/R`
+- Excluded those `N/R` records from the final modeling dataset
+- Converted road-user features into binary indicators
 
 ## Project Structure
 
 ```text
 CollisionIQ/
+│
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 │
 ├── data/
 │   ├── raw/
@@ -280,22 +286,55 @@ CollisionIQ/
 
 ## Technologies
 
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Scikit-learn
-* Folium
-* Joblib
-* GeoJSON
-* Jupyter
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Folium
+- Joblib
+- GeoJSON
+- Jupyter
+- Git
+- GitHub
+- GitHub Actions
+
+## Continuous Integration
+
+CollisionIQ uses **GitHub Actions** for automated continuous integration.
+
+The CI workflow runs automatically on:
+
+- Pushes to `main`
+- Pull requests targeting `main`
+
+The workflow validates the project on:
+
+- Python 3.11
+- Python 3.12
+
+The CI pipeline performs the following checks:
+
+- Checks out the latest repository code
+- Installs dependencies from `requirements.txt`
+- Verifies required Python packages can be imported
+- Compiles Python source files to detect syntax errors
+- Loads the saved `collisioniq_model.joblib` model to confirm compatibility
+
+The workflow configuration is located at:
+
+```text
+.github/workflows/ci.yml
+```
+
+The current CI status can be viewed through the GitHub Actions tab or through the status badge at the top of this README.
 
 ## Installation
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CollisionIQ.git
+git clone https://github.com/RipLiquid/CollisionIQ.git
 cd CollisionIQ
 ```
 
@@ -311,6 +350,12 @@ Activate it on Windows:
 .venv\Scripts\activate
 ```
 
+On macOS or Linux:
+
+```bash
+source .venv/bin/activate
+```
+
 Install dependencies:
 
 ```bash
@@ -319,50 +364,68 @@ pip install -r requirements.txt
 
 ## Running the Project
 
-Inspect the dataset:
+### Inspect the Dataset
 
 ```bash
 python src/inspect_data.py
 ```
 
-Audit data quality:
+### Audit Data Quality
 
 ```bash
 python src/audit_data.py
 ```
 
-Clean the raw data:
+### Clean the Raw Data
 
 ```bash
 python src/clean_data.py
 ```
 
-Run exploratory analysis:
+### Run Exploratory Data Analysis
 
 ```bash
 python src/eda.py
 python src/eda_part2.py
 ```
 
-Generate geographic density maps:
+### Generate Geographic Density Maps
 
 ```bash
 python src/hotspot_analysis.py
 ```
 
-Generate the interactive heatmap:
+### Generate the Interactive Heatmap
 
 ```bash
 python src/interactive_map.py
 ```
 
-Compare machine learning models:
+### Train the Baseline Model
+
+```bash
+python src/train_model.py
+```
+
+### Compare Machine Learning Models
 
 ```bash
 python src/compare_models.py
 ```
 
-Train and evaluate the final model:
+### Run Feature Engineering Experiment
+
+```bash
+python src/feature_model.py
+```
+
+### Analyze Model Feature Importance
+
+```bash
+python src/feature_importance.py
+```
+
+### Train and Evaluate the Final Model
 
 ```bash
 python src/final_model.py
@@ -388,11 +451,13 @@ model = joblib.load(
 
 The saved object includes both preprocessing and Logistic Regression classification steps.
 
+Because the preprocessing pipeline is stored with the classifier, new data can be passed through the same transformations used during training.
+
 ## Dataset
 
 CollisionIQ uses the **Toronto Police Service Traffic Collisions** dataset made available through the City of Toronto Open Data portal.
 
-The raw dataset is not included in this repository because of its size.
+The raw dataset is not included in this repository because of its large file size.
 
 Users should download the dataset separately and place the GeoJSON file at:
 
@@ -400,19 +465,10 @@ Users should download the dataset separately and place the GeoJSON file at:
 data/raw/traffic_collisions.geojson
 ```
 
-## Limitations
+Running:
 
-CollisionIQ should not be interpreted as a real-time collision prevention system.
+```bash
+python src/clean_data.py
+```
 
-Several model features, such as pedestrian, bicycle, and vehicle involvement, describe characteristics known once a collision has been recorded. Therefore, the machine learning component is best understood as **classifying injury likelihood from recorded collision characteristics**, rather than predicting whether a future collision will occur.
-
-Additional limitations include:
-
-* Lack of traffic-volume exposure data
-* Lack of road-length normalization
-* Missing coordinates for some records
-* Incomplete 2026 data
-* Possible reporting differences across years
-* Limited environmental and roadway-condition features
-
-
+will generate the processed dataset used by the analysis scripts.
