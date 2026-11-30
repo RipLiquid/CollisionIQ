@@ -57,60 +57,11 @@ This corresponds to:
 
 ## Key Findings
 
-### Road-User Involvement
-
-Pedestrian and bicycle involvement showed the strongest association with injury collisions.
-
-Exploratory analysis found approximately:
-
-- Pedestrian-involved collisions: **~80% injury rate**
-- Bicycle-involved collisions: **~74% injury rate**
-- Motorcycle-involved collisions: **~36% injury rate**
-- Automobile-involved collisions: **~13–14% injury rate**
-
-The Logistic Regression model also identified pedestrian and bicycle involvement as its strongest positive features.
-
-![Injury Collision Rate by Road User](images/injury_rate_by_road_user.png)
-
-### Collision Volume by Hour
-
-Collision volume is highest during the afternoon, particularly around the **3 PM to 5 PM** period.
-
-![Traffic Collisions by Hour](images/collisions_by_hour.png)
-
-However, collision frequency and injury likelihood are not the same.
-
-Evening collisions showed a higher injury percentage despite lower overall collision volume.
-
-![Injury Collision Rate by Hour](images/injury_rate_by_hour.png)
-
-### Collision Trends by Year
-
-Collision records increased from 2014 through 2019 before falling sharply during 2020 and 2021.
-
-Counts subsequently increased again.
-
-![Traffic Collisions by Year](images/collisions_by_year.png)
-
-> The 2026 data represents an incomplete year and should not be directly compared with complete annual totals.
-
-### Day-of-Week Patterns
-
-Friday records the highest overall collision volume, while Sunday records the lowest.
-
-![Traffic Collisions by Day](images/collisions_by_day.png)
-
-Injury rates remain relatively similar throughout the week, with Sunday showing a slightly higher percentage.
-
-![Injury Collision Rate by Day](images/injury_rate_by_day.png)
-
-### Neighbourhood Analysis
-
-The project also identifies neighbourhoods with the largest raw collision counts.
-
-![Top Collision Neighbourhoods](images/top_collision_neighbourhoods.png)
-
-Raw collision totals should not be interpreted directly as neighbourhood risk. Traffic volume, road length, population, intersection density, and other exposure factors are not controlled for in this analysis.
+- Pedestrian and bicycle collisions had injury rates of about 80% and 74%. [Road-user chart](images/injury_rate_by_road_user.png)
+- Collision counts peaked around 3–5 p.m., while injury share was higher later in the evening. [Hourly counts](images/collisions_by_hour.png) · [Hourly injury rates](images/injury_rate_by_hour.png)
+- Annual counts rose through 2019, fell in 2020–21, and then recovered. The 2026 snapshot covers part of the year. [Annual chart](images/collisions_by_year.png)
+- Fridays had the most collisions, and Sundays had the fewest. Injury rates varied little by day. [Daily counts](images/collisions_by_day.png) · [Daily injury rates](images/injury_rate_by_day.png)
+- [Neighbourhood counts](images/top_collision_neighbourhoods.png) show where more collisions were recorded. The totals do not account for exposure such as traffic volume or road length.
 
 ## Geospatial Analysis
 
