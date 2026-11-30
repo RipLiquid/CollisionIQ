@@ -331,36 +331,15 @@ The current CI status can be viewed through the GitHub Actions tab or through th
 
 ## Installation
 
-Clone the repository:
+Use Python 3.11 or 3.12, the versions validated in [CI](.github/workflows/ci.yml).
 
 ```bash
 git clone https://github.com/RipLiquid/CollisionIQ.git
 cd CollisionIQ
-```
-
-Create a virtual environment:
-
-```bash
 python -m venv .venv
 ```
 
-Activate it on Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-On macOS or Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
+On Windows PowerShell, run `.\.venv\Scripts\python.exe -m pip install -r requirements.txt`. On macOS or Linux, run `.venv/bin/python -m pip install -r requirements.txt`. Use the same environment's Python executable for the analysis commands.
 
 ## Running the Project
 
