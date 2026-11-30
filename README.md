@@ -364,72 +364,17 @@ pip install -r requirements.txt
 
 ## Running the Project
 
-### Inspect the Dataset
-
-```bash
-python src/inspect_data.py
-```
-
-### Audit Data Quality
-
-```bash
-python src/audit_data.py
-```
-
-### Clean the Raw Data
+After installing dependencies and placing the GeoJSON in the path under [Dataset](#dataset), run these commands from the repository root with your virtual environment's Python.
 
 ```bash
 python src/clean_data.py
-```
-
-### Run Exploratory Data Analysis
-
-```bash
 python src/eda.py
 python src/eda_part2.py
-```
-
-### Generate Geographic Density Maps
-
-```bash
 python src/hotspot_analysis.py
-```
-
-### Generate the Interactive Heatmap
-
-```bash
-python src/interactive_map.py
-```
-
-### Train the Baseline Model
-
-```bash
-python src/train_model.py
-```
-
-### Compare Machine Learning Models
-
-```bash
-python src/compare_models.py
-```
-
-### Run Feature Engineering Experiment
-
-```bash
-python src/feature_model.py
-```
-
-### Analyze Model Feature Importance
-
-```bash
-python src/feature_importance.py
-```
-
-### Train and Evaluate the Final Model
-
-```bash
 python src/final_model.py
 ```
+
+See [optional experiments](docs/experiments.md) for the dataset audit, interactive map, model comparisons, and feature analysis.
 
 ## Saved Model
 
