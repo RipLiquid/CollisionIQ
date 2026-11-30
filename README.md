@@ -21,39 +21,11 @@ The final model is a class-balanced Logistic Regression pipeline trained on temp
 
 ## Key Results
 
-The cleaned dataset contains:
+The cleaned dataset contains **825,261 collisions**, including **112,294 injury collisions (13.6%)** and **690,856 records with valid coordinates**.
 
-- **825,261 usable collision records**
-- **112,294 injury collisions**
-- **690,856 records with valid geographic coordinates**
-- Approximately **13.6%** of collisions classified as injury collisions
+The final class-balanced logistic regression model achieved **0.564 F1** and **0.787 ROC-AUC**. Its test-set accuracy was 88.1%, precision was 56.3%, recall was 56.4%, and average precision was about 0.53.
 
-The final machine learning model achieved:
-
-| Metric | Score |
-|---|---:|
-| Accuracy | ~88.1% |
-| Precision | ~56.3% |
-| Recall | ~56.4% |
-| F1 Score | **0.564** |
-| ROC-AUC | **0.787** |
-| Average Precision | ~0.53 |
-
-### Confusion Matrix
-
-The final model produced:
-
-```text
-[[131558   9778]
- [  9769  12623]]
-```
-
-This corresponds to:
-
-- **131,558** correctly classified non-injury collisions
-- **12,623** correctly classified injury collisions
-- **9,778** false-positive injury classifications
-- **9,769** injury collisions missed by the model
+The test set contained 12,623 true positives, 131,558 true negatives, 9,778 false positives, and 9,769 false negatives.
 
 ## Key Findings
 
