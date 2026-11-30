@@ -114,25 +114,21 @@ Raw collision totals should not be interpreted directly as neighbourhood risk. T
 
 ## Geospatial Analysis
 
-CollisionIQ uses longitude and latitude data to visualize collision density across Toronto.
-
-Approximately **134,405 records** contained invalid geographic coordinates and were retained for non-geographic analysis while being excluded from spatial visualizations.
+The maps use 690,856 collision records with valid coordinates. The other 134,405 remain in the non-spatial analysis.
 
 ### Overall Collision Density
+
+Includes every mapped collision, regardless of injury outcome.
 
 ![Toronto Collision Density](images/collision_density_map.png)
 
 ### Injury Collision Density
 
+Uses only mapped collisions that involved an injury.
+
 ![Toronto Injury Collision Density](images/injury_collision_density_map.png)
 
-The project also generates an interactive Folium heatmap:
-
-```text
-images/collision_heatmap.html
-```
-
-The interactive visualization allows users to zoom and explore collision concentrations across Toronto using an OpenStreetMap basemap.
+Open the [interactive Folium heatmap](images/collision_heatmap.html) locally to pan and zoom the map.
 
 ## Machine Learning
 
