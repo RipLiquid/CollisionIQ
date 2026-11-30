@@ -219,20 +219,6 @@ Because the preprocessing pipeline is stored with the classifier, new data can b
 
 ## Dataset
 
-CollisionIQ uses the **Toronto Police Service Traffic Collisions** dataset made available through the City of Toronto Open Data portal.
+The project snapshot covers **2014–2026**, with partial coverage in 2026. Download the GeoJSON export from the [Toronto Police Service Traffic Collisions dataset](https://data.torontopolice.on.ca/datasets/bc4c72a793014a55a674984ef175a6f3_0/explore).
 
-The raw dataset is not included in this repository because of its large file size.
-
-Users should download the dataset separately and place the GeoJSON file at:
-
-```text
-data/raw/traffic_collisions.geojson
-```
-
-Running:
-
-```bash
-python src/clean_data.py
-```
-
-will generate the processed dataset used by the analysis scripts.
+Create `data/raw` and `data/processed` under the repository root. Save the download as `data/raw/traffic_collisions.geojson`. Run `python src/clean_data.py` to create `data/processed/traffic_collisions_clean.csv`.
