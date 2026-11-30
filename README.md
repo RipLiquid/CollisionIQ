@@ -2,22 +2,7 @@
 
 [![CollisionIQ CI](https://github.com/RipLiquid/CollisionIQ/actions/workflows/ci.yml/badge.svg)](https://github.com/RipLiquid/CollisionIQ/actions/workflows/ci.yml)
 
-CollisionIQ is a Python-based data science and machine learning project that analyzes more than 825,000 Toronto traffic collision records to identify temporal, geographic, and road-user patterns associated with injury collisions.
-
-The project combines data cleaning, exploratory data analysis, geospatial visualization, interactive mapping, feature engineering, and machine learning to classify whether a recorded collision involved an injury.
-
-## Project Overview
-
-CollisionIQ analyzes Toronto traffic collision data from 2014 through 2026 and explores questions such as:
-
-- When do the most traffic collisions occur?
-- At what times are collisions more likely to involve injuries?
-- Which road users are most strongly associated with injury collisions?
-- Which Toronto neighbourhoods record the highest collision counts?
-- Where are collision hotspots geographically concentrated?
-- Can machine learning classify injury collisions from recorded collision characteristics?
-
-The final model is a class-balanced Logistic Regression pipeline trained on temporal, geographic, and road-user features.
+CollisionIQ uses Toronto traffic collision records to classify whether a crash involved an injury. It maps collision hotspots, compares injury rates by time and road-user involvement, and evaluates a class-balanced logistic regression model.
 
 ## Key Results
 
