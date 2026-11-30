@@ -67,19 +67,9 @@ Pedestrian and bicycle involvement had the largest positive coefficients in the 
 
 ## Data Cleaning
 
-The raw dataset required several preprocessing steps:
+[The cleaning script](src/clean_data.py) converts dates and numeric fields, marks missing values, and keeps records with unusable coordinates for non-spatial analysis. It removes four rows with unusable injury labels, leaving **825,261 of the 825,265 raw records** in this snapshot.
 
-- Parsed approximately 825,000 GeoJSON features
-- Converted collision dates from millisecond timestamps
-- Converted year and hour columns to numeric values
-- Replaced artificial `"None"` strings with missing values
-- Converted missing fatality values to zero
-- Identified invalid `(0, 0)` geographic coordinates
-- Preserved non-geographic records for statistical analysis
-- Removed four records with unusable injury target values
-- Identified 6,622 records where all road-user fields contained `N/R`
-- Excluded those `N/R` records from the final modeling dataset
-- Converted road-user features into binary indicators
+[The final model](src/final_model.py) also excludes **6,622 records** where all road-user fields were marked `N/R` and encodes road-user involvement as binary indicators.
 
 ## Project Structure
 
