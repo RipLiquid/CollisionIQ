@@ -136,48 +136,14 @@ The interactive visualization allows users to zoom and explore collision concent
 
 ## Machine Learning
 
-### Target
+The model predicts `INJURY_COLLISIONS`, where `1` means an injury collision and `0` means a non-injury collision. Inputs include the hour, month, weekday, police division, neighbourhood, and reported involvement of motorists, motorcyclists, passengers, cyclists, and pedestrians. Road-user inputs are binary indicators and categorical inputs are one-hot encoded.
 
-The model classifies:
-
-```text
-INJURY_COLLISIONS
-
-0 = Non-Injury Collision
-1 = Injury Collision
-```
-
-### Features
-
-The final model uses:
-
-- Hour of day
-- Month
-- Day of week
-- Toronto Police division
-- Neighbourhood
-- Automobile involvement
-- Motorcycle involvement
-- Passenger involvement
-- Bicycle involvement
-- Pedestrian involvement
-
-Road-user variables are converted to binary indicators, while categorical variables are processed using one-hot encoding.
-
-### Models Evaluated
-
-Several modeling approaches were tested:
-
-| Model | F1 Score | ROC-AUC |
+| Model | F1 | ROC-AUC |
 |---|---:|---:|
-| Logistic Regression Baseline | 0.560 | 0.780 |
-| Random Forest | 0.560 | 0.780 |
-| Feature-Engineered Logistic Regression | 0.559 | 0.785 |
-| **Final Cleaned Logistic Regression** | **0.564** | **0.787** |
-
-Increasing model complexity did not substantially improve performance.
-
-Cleaning the modeling dataset and improving feature representation produced a greater benefit than replacing Logistic Regression with Random Forest.
+| Logistic regression baseline | 0.560 | 0.780 |
+| Random forest | 0.560 | 0.780 |
+| Feature-engineered logistic regression | 0.559 | 0.785 |
+| **Final cleaned logistic regression** | **0.564** | **0.787** |
 
 ## Model Evaluation
 
