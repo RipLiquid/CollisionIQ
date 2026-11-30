@@ -201,19 +201,9 @@ The model achieved an Average Precision score of approximately **0.53**.
 
 ## Feature Importance
 
-Logistic Regression coefficients were examined to understand which features were most strongly associated with injury classifications.
-
-The largest positive coefficients included:
-
-1. Pedestrian involvement
-2. Bicycle involvement
-3. Passenger involvement
-4. Motorcycle involvement
-5. Automobile involvement
+Pedestrian and bicycle involvement had the largest positive coefficients in the final logistic regression model. These coefficients describe associations learned from the data.
 
 ![Model Feature Importance](images/model_feature_importance.png)
-
-These coefficients represent associations within the model and should not be interpreted as causal relationships.
 
 ## Data Cleaning
 
