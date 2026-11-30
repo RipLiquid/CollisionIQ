@@ -181,23 +181,13 @@ Cleaning the modeling dataset and improving feature representation produced a gr
 
 ## Model Evaluation
 
-### Confusion Matrix
+The confusion matrix shows errors at the model's chosen threshold. The ROC and precision–recall curves show how its performance changes across thresholds, with precision–recall focused on the minority injury class.
 
-![CollisionIQ Confusion Matrix](images/confusion_matrix.png)
+![Confusion matrix for the final model](images/confusion_matrix.png)
 
-### ROC Curve
+![ROC curve for the final model](images/roc_curve.png)
 
-![CollisionIQ ROC Curve](images/roc_curve.png)
-
-The final model achieved a ROC-AUC of approximately **0.787**, indicating useful separation between injury and non-injury collision records.
-
-### Precision-Recall Curve
-
-![CollisionIQ Precision-Recall Curve](images/precision_recall_curve.png)
-
-Because injury collisions represent a minority of the dataset, Precision-Recall performance provides additional insight beyond accuracy alone.
-
-The model achieved an Average Precision score of approximately **0.53**.
+![Precision–recall curve for the final model](images/precision_recall_curve.png)
 
 ## Feature Importance
 
